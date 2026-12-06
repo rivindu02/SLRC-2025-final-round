@@ -6,6 +6,10 @@ Welcome to the official repository for the PixieBots’ robot, a top-five finali
 
 ---
 
+## My contributions (Rivindu Kumarage)
+
+Finalised the robot's task algorithm, wrote and debugged the core logic, and helped assemble the robot.
+
 ## 🚀 Robot Overview
 
 Our robot features a compact, robust mechanical design (**24 cm x 18 cm**) and a custom **4-Degrees of Freedom (DoF) robotic arm**. It’s engineered for precision, adaptability, and autonomous operation in dynamic, unpredictable environments.
